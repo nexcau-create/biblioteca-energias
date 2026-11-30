@@ -8,7 +8,7 @@ title: Leis — A
 
 ## Registros
 
-- [Aiti Fiy](./aiti-fiy) — Origem Telúrica · Nível 1
+- [Akdig Eol](./akdig-eol) — Origem Sagrada · Nível 3\n- [Aiti Fiy](./aiti-fiy) — Origem Telúrica · Nível 1
 - [Alsi Elga](./alsi-elga) — Origem Telúrica · Nível 1
 - [Apeieo Suorp](./apeieo-suorp) — Origem Telúrica · Nível 1
 - [Apeio Sepuo](./apeio-sepuo) — Origem Sagrada · Nível 3
