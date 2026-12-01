@@ -9,5 +9,6 @@ title: Runas — C
 ## Registros
 
 - [Cojsu](./cojsu) — Origem Petir
+- [Cofe](./cofe) — Origem Petir
 
 [← Voltar ao índice alfabético](./)
