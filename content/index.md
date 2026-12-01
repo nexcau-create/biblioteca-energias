@@ -43,7 +43,7 @@ title: Biblioteca do Conhecimento Magístico
   </a>
 
   <a class="book-card book-elementos" href="livros/elementos/">
-    <div class="book-cover-image" role="img" aria-label="Capa do Livro VIII — Elementos" style="width:100%;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;border-radius:10px;background:linear-gradient(145deg,#182a36,#314b55);color:#f4eee2;font-size:1.4rem;font-weight:700;letter-spacing:.08em;text-align:center;padding:1rem;box-sizing:border-box">LIVRO VIII<br/>ELEMENTOS</div>
+    <img class="book-cover-image" src="capas/elementos.jpg" alt="Capa do Livro VIII — Elementos" style="width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.18)" />
     <span class="book-caption"><strong>Livro VIII — Elementos</strong><small>Meios de condução e manifestação da energia</small></span>
   </a>
 </section>
