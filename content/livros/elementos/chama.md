@@ -1,10 +1,10 @@
 ---
-title: Chama — Livro VIII
+title: Chama — Livro VII
 ---
 
 # Chama
 
-[← Voltar ao Livro VIII — Elementos](./)
+[← Voltar ao Livro VII — Elementos](./)
 
 ## Identidade do elemento
 
@@ -26,4 +26,4 @@ Este capítulo poderá receber combinações com outros elementos, desde que a f
 
 Esta é a descrição-base do capítulo. Novas propriedades, técnicas e exemplos serão acrescentados conforme os estudos e definições do catálogo.
 
-[← Voltar ao Livro VIII — Elementos](./)
+[← Voltar ao Livro VII — Elementos](./)
