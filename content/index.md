@@ -37,6 +37,11 @@ title: Biblioteca do Conhecimento Magístico
     <span class="book-caption"><strong>Livro VI — Símbolos</strong><small>Catálogo de símbolos individuais</small></span>
   </a>
 
+  <a class="book-card book-elementos" href="livros/elementos/">
+    <div class="book-cover-image" role="img" aria-label="Capa do Livro VIII — Elementos" style="width:100%;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;border-radius:10px;background:linear-gradient(145deg,#182a36,#314b55);color:#f4eee2;font-size:1.4rem;font-weight:700;letter-spacing:.08em;text-align:center;padding:1rem;box-sizing:border-box">LIVRO VIII<br/>ELEMENTOS</div>
+    <span class="book-caption"><strong>Livro VIII — Elementos</strong><small>Meios de condução e manifestação da energia</small></span>
+  </a>
+
   <a class="book-card book-sinergias" href="livros/sinergias/">
     <img class="book-cover-image" src="livros/sinergias/capa.svg" alt="Capa do Livro VII — Sinergias" style="width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.18)" />
     <span class="book-caption"><strong>Livro VII — Sinergias</strong><small>Programação e Manipulação Avançada</small></span>
