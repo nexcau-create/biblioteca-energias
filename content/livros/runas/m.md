@@ -9,5 +9,6 @@ title: Runas — M
 ## Registros
 
 - [Mfi](./mfi) — Origem Petir
+- [Malbz](./malbz) — Origem Petir
 
 [← Voltar ao índice alfabético](./)
