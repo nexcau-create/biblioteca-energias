@@ -9,5 +9,6 @@ title: Runas — S
 ## Registros
 
 - [Sufn](./sufn) — Origem Petir
+- [Sujm](./sujm) — Origem Petir
 
 [← Voltar ao índice alfabético](./)
