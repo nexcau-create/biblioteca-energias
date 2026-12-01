@@ -33,7 +33,16 @@ export const defaultContentPageLayout: PageLayout = {
         { Component: Component.Darkmode() },
       ],
     }),
-    Component.Explorer(),
+    Component.Explorer({
+      // Oculta permanentemente o antigo livro de Sinergias da navegação.
+      filterFn: (node) => node.slugSegment !== "tags" && node.slugSegment !== "sinergias",
+      // Mantém a numeração oficial da coleção na árvore lateral.
+      mapFn: (node) => {
+        if (node.slugSegment === "elementos") {
+          node.displayName = "Livro VII — Elementos"
+        }
+      },
+    }),
   ],
   right: [Component.DesktopOnly(Component.TableOfContents())],
 }
@@ -50,7 +59,16 @@ export const defaultListPageLayout: PageLayout = {
         { Component: Component.Darkmode() },
       ],
     }),
-    Component.Explorer(),
+    Component.Explorer({
+      // Oculta permanentemente o antigo livro de Sinergias da navegação.
+      filterFn: (node) => node.slugSegment !== "tags" && node.slugSegment !== "sinergias",
+      // Mantém a numeração oficial da coleção na árvore lateral.
+      mapFn: (node) => {
+        if (node.slugSegment === "elementos") {
+          node.displayName = "Livro VII — Elementos"
+        }
+      },
+    }),
   ],
   right: [],
 }
