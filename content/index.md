@@ -40,7 +40,7 @@ title: Biblioteca do Conhecimento Magístico
 
 
   <a class="book-card book-elementos" href="livros/elementos/">
-    <img class="book-cover-image" src="capas/elementos.jpg" alt="Capa do Livro VII — Elementos" style="width:100%;height:auto;display:block;border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.18)" />
+    <img class="book-cover-image" src="capas/Biblioteca%20das%20Energias_%20Elementoscuntegn.png" alt="Capa do Livro VII — Elementos" style="width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:left center;display:block;border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.18)" />
     <span class="book-caption"><strong>Livro VII — Elementos</strong><small>Meios de condução e manifestação da energia</small></span>
   </a>
 </section>
