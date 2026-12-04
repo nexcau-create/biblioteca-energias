@@ -20,6 +20,10 @@ description: "Energia Xanami, linhagem Solar, origem Divina, elemento Fogo. Frag
 | Grau de confiança | Médio |
 | Estado editorial | Registrada |
 
+## Observação sobre a afinidade elemental
+
+O elemento indicado nesta ficha representa a **maior afinidade da energia**: é por meio dele que ela consegue expressar sua totalidade. Essa indicação não significa exclusividade nem impede sua associação com outros elementos. Cada elemento possui características próprias e pode atuar de maneira diferente em conjunto com a energia, complementando, direcionando ou auxiliando a manifestação de outros aspectos de suas funções.
+
 ## Cristal e formação
 
 Fragmento de tsavorita com incrustações de calcita.
