@@ -19,6 +19,10 @@ description: "Energia Agaei, linhagem Laurp, origem Astral, elemento Raio. Fluor
 | Áreas secundárias | Corpo e Mente |
 | Estado editorial | Registrada |
 
+## Observação sobre a afinidade elemental
+
+O elemento indicado nesta ficha representa a **maior afinidade da energia**: é por meio dele que ela consegue expressar sua totalidade. Essa indicação não significa exclusividade nem impede sua associação com outros elementos. Cada elemento possui características próprias e pode atuar de maneira diferente em conjunto com a energia, complementando, direcionando ou auxiliando a manifestação de outros aspectos de suas funções.
+
 ## Cristal e formação
 
 Placa de geodo aberto com linhas paralelas avermelhadas.
