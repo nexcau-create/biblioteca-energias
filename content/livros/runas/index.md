@@ -10,6 +10,6 @@ Catálogo textual das runas estudadas e registradas na Biblioteca do Conheciment
 
 Selecione uma letra para consultar os registros. Letras sem registros cadastrados aparecem riscadas.
 
-[A](./a) · ~~B~~ · [C](./c) · ~~D~~ · ~~E~~ · ~~F~~ · ~~G~~ · ~~H~~ · ~~I~~ · ~~J~~ · [K](./k) · ~~L~~ · [M](./m) · ~~N~~ · ~~O~~ · ~~P~~ · ~~Q~~ · ~~R~~ · [S](./s) · [T](./t) · ~~U~~ · [V](./v) · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
+[A](https://nexcau-create.github.io/biblioteca-energias/livros/runas/a) · ~~B~~ · [C](https://nexcau-create.github.io/biblioteca-energias/livros/runas/c) · ~~D~~ · ~~E~~ · ~~F~~ · ~~G~~ · ~~H~~ · ~~I~~ · ~~J~~ · [K](https://nexcau-create.github.io/biblioteca-energias/livros/runas/k) · ~~L~~ · [M](https://nexcau-create.github.io/biblioteca-energias/livros/runas/m) · ~~N~~ · ~~O~~ · ~~P~~ · ~~Q~~ · ~~R~~ · [S](https://nexcau-create.github.io/biblioteca-energias/livros/runas/s) · [T](https://nexcau-create.github.io/biblioteca-energias/livros/runas/t) · ~~U~~ · [V](https://nexcau-create.github.io/biblioteca-energias/livros/runas/v) · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
 
-[Voltar à Biblioteca](../../)
+[Voltar à Biblioteca](https://nexcau-create.github.io/biblioteca-energias/)
