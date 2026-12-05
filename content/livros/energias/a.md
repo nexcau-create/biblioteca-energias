@@ -14,6 +14,7 @@ title: Energias — A
 - [Afafiel](./afafiel) — Sirio · Astral · Matéria escura
 - [Afaiet](./afaiet) — Sirio · Astral · Ar
 - [Afecit](./afecit) — Siriorit · Astral · Ar
+- [Afit](./afit) — Sirio · Primordial · Chama
 - [Agaei](./agaei) — Laurp · Astral · Raio
 - [Agauei](./agauei) — Sirio · Astral · Vibração
 - [Aimeu](./aimeu) — Aurio · Astral · Ar
