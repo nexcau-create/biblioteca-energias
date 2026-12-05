@@ -10,6 +10,6 @@ Catálogo textual dos símbolos estudados e registrados na Biblioteca do Conheci
 
 Selecione uma letra para consultar os registros. Letras sem registros cadastrados aparecem riscadas.
 
-[A](./a) · [B](./b) · [C](./c) · [D](./d) · ~~E~~ · [F](./f) · ~~G~~ · ~~H~~ · ~~I~~ · ~~J~~ · ~~K~~ · [L](./l) · [M](./m) · [N](./n) · [O](./o) · ~~P~~ · ~~Q~~ · [S](./s) · ~~T~~ · ~~U~~ · ~~V~~ · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
+[A](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/a) · [B](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/b) · [C](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/c) · [D](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/d) · ~~E~~ · [F](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/f) · ~~G~~ · ~~H~~ · ~~I~~ · ~~J~~ · ~~K~~ · [L](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/l) · [M](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/m) · [N](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/n) · [O](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/o) · ~~P~~ · ~~Q~~ · [S](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/s) · ~~T~~ · ~~U~~ · ~~V~~ · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
 
-[Voltar à Biblioteca](../../)
+[Voltar à Biblioteca](https://nexcau-create.github.io/biblioteca-energias/)
