@@ -8,6 +8,7 @@ title: Códigos — L
 
 ## Registros
 
+- [Lnau](./lnau) — Asir · Sagrada · Colapsa amarrações e alinha o corpo energético
 - [Lfai](./lfai) — Arturiana · Astral · Registro inicial
 
 [← Voltar ao índice alfabético](./index)
