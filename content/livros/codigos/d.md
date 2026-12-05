@@ -8,6 +8,7 @@ title: Códigos — D
 
 ## Registros
 
+- [Dihl](./dihl) — Orion · Sagrada · Encapsulamento de conexões e vínculos
 - [Diglfa](./diglfa) — Sírio · Astral · Registro inicial
 
 [← Voltar ao índice alfabético](./index)
