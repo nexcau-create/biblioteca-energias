@@ -10,6 +10,6 @@ Catálogo textual das leis estudadas e registradas na Biblioteca do Conhecimento
 
 Selecione uma letra para consultar os registros. Letras sem registros cadastrados aparecem riscadas.
 
-[A](./a) · [B](./b) · [C](./c) · [D](./d) · ~~E~~ · [F](./f) · [G](../../livros/leis/g) · ~~H~~ · ~~I~~ · [J](./j) · ~~K~~ · ~~L~~ · ~~M~~ · ~~N~~ · ~~O~~ · ~~P~~ · ~~Q~~ · ~~R~~ · ~~S~~ · ~~T~~ · ~~U~~ · ~~V~~ · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
+[A](https://nexcau-create.github.io/biblioteca-energias/livros/leis/a) · [B](https://nexcau-create.github.io/biblioteca-energias/livros/leis/b) · [C](https://nexcau-create.github.io/biblioteca-energias/livros/leis/c) · [D](https://nexcau-create.github.io/biblioteca-energias/livros/leis/d) · ~~E~~ · [F](https://nexcau-create.github.io/biblioteca-energias/livros/leis/f) · [G](https://nexcau-create.github.io/biblioteca-energias/livros/leis/../livros/leis/g) · ~~H~~ · ~~I~~ · [J](https://nexcau-create.github.io/biblioteca-energias/livros/leis/j) · ~~K~~ · ~~L~~ · ~~M~~ · ~~N~~ · ~~O~~ · ~~P~~ · ~~Q~~ · ~~R~~ · ~~S~~ · ~~T~~ · ~~U~~ · ~~V~~ · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
 
-[Voltar à Biblioteca](../../)
+[Voltar à Biblioteca](https://nexcau-create.github.io/biblioteca-energias/)
