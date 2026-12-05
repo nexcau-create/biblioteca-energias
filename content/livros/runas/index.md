@@ -10,6 +10,6 @@ Catálogo textual das runas estudadas e registradas na Biblioteca do Conheciment
 
 Selecione uma letra para consultar os registros. Letras sem registros cadastrados aparecem riscadas.
 
-[A](./a) · ~~B~~ · [C](./c) · ~~D~~ · ~~E~~ · ~~F~~ · ~~G~~ · ~~H~~ · ~~I~~ · ~~J~~ · ~~K~~ · ~~L~~ · [M](./m) · ~~N~~ · ~~O~~ · ~~P~~ · ~~Q~~ · ~~R~~ · [S](./s) · [T](./t) · ~~U~~ · ~~V~~ · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
+[A](./a) · ~~B~~ · [C](./c) · ~~D~~ · ~~E~~ · ~~F~~ · ~~G~~ · ~~H~~ · ~~I~~ · ~~J~~ · ~~K~~ · ~~L~~ · [M](./m) · ~~N~~ · ~~O~~ · ~~P~~ · ~~Q~~ · ~~R~~ · [S](./s) · [T](./t) · ~~U~~ · [V](./v) · ~~W~~ · ~~X~~ · ~~Y~~ · ~~Z~~
 
 [Voltar à Biblioteca](../../)
