@@ -19,40 +19,40 @@ Cada capítulo apresenta a identidade do elemento, seu princípio de atuação, 
 
 ### Elementos fundamentais
 
-- [Fogo](./fogo)
-- [Terra](./terra)
-- [Eletricidade](./eletricidade)
-- [Ar](./ar)
-- [Água](./agua)
-- [Som](./som)
-- [Luz](./luz)
-- [Ectoplasma](./ectoplasma)
-- [Matéria Escura](./materia-escura)
+- [Fogo](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/fogo)
+- [Terra](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/terra)
+- [Eletricidade](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/eletricidade)
+- [Ar](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/ar)
+- [Água](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/agua)
+- [Som](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/som)
+- [Luz](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/luz)
+- [Ectoplasma](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/ectoplasma)
+- [Matéria Escura](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/materia-escura)
 
 ### Elementos derivados e meios específicos
 
-- [Chama](./chama)
-- [Cristal](./cristal)
-- [Metal](./metal)
-- [Ligas Metálicas](./ligas-metalicas)
-- [Raio](./raio)
-- [Pressão Atmosférica](./pressao-atmosferica)
-- [Pressão Acentuada](./pressao-acentuada)
-- [Vibração](./vibracao)
-- [Onda](./onda)
-- [Densificação da Matéria](./densificacao-da-materia)
-- [Matéria Visível](./materia-visivel)
+- [Chama](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/chama)
+- [Cristal](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/cristal)
+- [Metal](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/metal)
+- [Ligas Metálicas](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/ligas-metalicas)
+- [Raio](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/raio)
+- [Pressão Atmosférica](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/pressao-atmosferica)
+- [Pressão Acentuada](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/pressao-acentuada)
+- [Vibração](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/vibracao)
+- [Onda](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/onda)
+- [Densificação da Matéria](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/densificacao-da-materia)
+- [Matéria Visível](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/materia-visivel)
 
 ### Frequência e estados
 
-- [Frequência](./frequencia)
-- [Gelo](./gelo)
-- [Névoa](./nevoa)
-- [Plasma](./plasma)
-- [Solar](./solar)
+- [Frequência](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/frequencia)
+- [Gelo](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/gelo)
+- [Névoa](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/nevoa)
+- [Plasma](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/plasma)
+- [Solar](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/solar)
 
 ## Possíveis expansões futuras
 
 Além dos elementos já catalogados, vale estudar **Magnetismo**, **Gravidade**, **Movimento/Cinética**, **Vácuo** e **Bioeletricidade**. Por enquanto, ficam como propostas de expansão, sem serem tratados como capítulos oficiais até definirmos suas diferenças, limites e aplicações.
 
-[Voltar à Biblioteca](../../)
+[Voltar à Biblioteca](https://nexcau-create.github.io/biblioteca-energias/)
