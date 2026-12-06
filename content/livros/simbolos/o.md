@@ -9,5 +9,6 @@ title: Símbolos — O
 ## Registros
 
 - [Olgai](./olgai) — Peu · Primordial · Isolamento e identificação de vínculos
+- [Olikm](./olikm) — Aurie · Astral · Identificação e mapeamento de formas-pensamento
 
 [← Voltar ao índice alfabético](./)
