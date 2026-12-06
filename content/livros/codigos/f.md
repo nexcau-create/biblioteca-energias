@@ -9,5 +9,6 @@ title: Códigos — F
 ## Registros
 
 - [Figs](./figs) — Sírio · Astral · Registro inicial
+- [Fikmhia](./fikmhia) — Sirio · Sagrada · Registro inicial
 
 [← Voltar ao índice alfabético](./index)
