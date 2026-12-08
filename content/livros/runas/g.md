@@ -8,6 +8,7 @@ title: Runas — G
 
 ## Registros
 
+- [Gfijm](./gfijm) — Origem Petir
 - [Gkmk](./gkmk) — Origem Petir
 
 [← Voltar ao índice alfabético](./index)
