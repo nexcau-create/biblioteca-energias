@@ -8,6 +8,7 @@ title: Símbolos — S
 
 ## Registros
 
+- [Sueih](./sueih) — Veriti · Astral · Estabilização espiritual e equilíbrio energético
 - [Sinep](./sinep) — Lin · Astral · Limpeza emocional e harmonização
 
 [← Voltar ao índice alfabético](./index)
