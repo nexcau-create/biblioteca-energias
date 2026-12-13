@@ -8,6 +8,7 @@ title: Códigos — S
 
 ## Registros
 
+- [Siriy](./siriy) — Aurie · Primordial
 - [Surpeu](./surpeu) — Sirio · Astral · Registro inicial
 
 [← Voltar ao índice alfabético](./index)
