@@ -15,5 +15,6 @@ title: Runas — A
 - [Asiuf](./asiuf) — Origem Petir
 - [Ahvi](./ahvi) — Origem Petir
 - [Ajau](./ajau) — Origem Petir
+- [Auwi](./auwi) — Origem Petir
 
 [← Voltar ao índice alfabético](./)
