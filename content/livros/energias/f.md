@@ -8,6 +8,7 @@ title: Energias — F
 
 ## Registros
 
+- [Fotau](./fotau) — apis · Astral · Luz
 - [Fukmhae](./fukmhae) — Aht · Primordial · Ligas Metálicas
 
 [← Voltar ao índice alfabético](./)
