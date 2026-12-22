@@ -8,6 +8,7 @@ title: Energias — A
 
 ## Registros
 
+- [Adieo](./adieo) — auhu · Primordial · Fogo
 - [Aeito](./aeito) — Orion · Astral · Ar
 - [Afaeu](./afaeu) — Orion · Divina · Raio
 - [Afafel](./afafel) — Seurio · Astral · Fogo
