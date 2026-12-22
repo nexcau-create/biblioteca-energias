@@ -8,6 +8,7 @@ title: Leis — J
 
 ## Registros
 
+- [jurev sepc](./jurev-sepc) — Origem Divina · Nível 4
 - [Jmafm Kmohmf](./jmafm-kmohmf) — Origem Astral · Nível 2
 - [Jmafm Tkmi](./jmafm-tkmi) — Origem Sagrada · Nível 3
 
