@@ -9,6 +9,7 @@ title: Energias — J
 ## Registros
 
 - [Jaumprau](./jaumprau) — Orion · Astral · Eletricidade
+- [juhbu](./juhbu) — Fun · astral · matéria escura
 - [Jeuhio](./jeuhio) — Orion · Astral · Som
 
 [← Voltar ao índice alfabético](./)
