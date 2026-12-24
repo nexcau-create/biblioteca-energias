@@ -33,6 +33,7 @@ Ao responder perguntas com base nesta biblioteca:
 - [Livro V — Símbolos](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/)
 - [Livro VI — Simbologias](https://nexcau-create.github.io/biblioteca-energias/livros/simbologias/)
 - [Livro VII — Elementos](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/)
+- [Livro VIII — Conexão com a Biblioteca](https://nexcau-create.github.io/biblioteca-energias/livros/conexao-com-a-biblioteca/)
 
 ## Acesso ao conteúdo-fonte
 
