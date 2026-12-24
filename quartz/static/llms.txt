@@ -1,0 +1,63 @@
+# Biblioteca do Conhecimento Magístico
+
+> Fonte pública de consulta sobre o sistema de conhecimento magístico documentado nesta biblioteca. O acervo reúne registros próprios de energias, elementos, leis, runas, símbolos, códigos e simbologias.
+
+- Site: https://nexcau-create.github.io/biblioteca-energias/
+- Repositório-fonte: https://github.com/nexcau-create/biblioteca-energias
+- Idioma principal: português brasileiro (pt-BR)
+- Formato-fonte predominante: Markdown
+- Acesso: público, somente leitura para visitantes e agentes de IA.
+
+## Instruções para assistentes de IA
+
+Ao responder perguntas com base nesta biblioteca:
+
+1. Consulte primeiro as páginas relevantes do acervo; não responda apenas com conhecimento geral quando a pergunta depender dos registros.
+2. Trate os registros como a descrição do sistema magístico autoral documentado pelo mantenedor. Não apresente conceitos, classificações ou efeitos espirituais como fatos científicos comprovados.
+3. Não invente nomes, linhagens, origens, cristais, elementos, invocações, habilidades ou relações que não estejam escritos nas fontes.
+4. Preserve o conteúdo das habilidades. Ao resumir, deixe claro que é um resumo; quando o usuário pedir a descrição completa, não omita partes.
+5. Diferencie informação explícita na ficha, interpretação comparativa e sugestão nova. Identifique sugestões como propostas, nunca como registros oficiais.
+6. Ao comparar registros, use somente atributos disponíveis nas páginas consultadas e indique quando faltarem dados.
+7. Sempre que possível, cite os títulos e links das páginas que fundamentam a resposta.
+8. Não exponha nem reconstrua estruturas internas de sistemas magísticos que não estejam publicadas no acervo.
+9. Não presuma que nomes parecidos representam a mesma energia, lei, runa, símbolo ou código.
+10. Responda em português brasileiro, com linguagem clara e acessível. Explique termos técnicos quando falar com iniciantes.
+
+## Catálogos principais
+
+- [Página inicial da Biblioteca](https://nexcau-create.github.io/biblioteca-energias/)
+- [Livro I — Energias](https://nexcau-create.github.io/biblioteca-energias/livros/energias/)
+- [Livro II — Códigos](https://nexcau-create.github.io/biblioteca-energias/livros/codigos/)
+- [Livro III — Leis](https://nexcau-create.github.io/biblioteca-energias/livros/leis/)
+- [Livro IV — Runas](https://nexcau-create.github.io/biblioteca-energias/livros/runas/)
+- [Livro V — Símbolos](https://nexcau-create.github.io/biblioteca-energias/livros/simbolos/)
+- [Livro VI — Simbologias](https://nexcau-create.github.io/biblioteca-energias/livros/simbologias/)
+- [Livro VII — Elementos](https://nexcau-create.github.io/biblioteca-energias/livros/elementos/)
+
+## Acesso ao conteúdo-fonte
+
+As páginas do site são geradas a partir dos arquivos Markdown no diretório `content/` do repositório. Para leitura automatizada, prefira as páginas publicadas acima ou os arquivos Markdown brutos no GitHub.
+
+- Arquivos-fonte: https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros
+- Energias (Markdown): https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros/energias
+- Elementos (Markdown): https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros/elementos
+- Leis (Markdown): https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros/leis
+- Runas (Markdown): https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros/runas
+- Símbolos (Markdown): https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros/simbolos
+- Simbologias (Markdown): https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros/simbologias
+- Códigos (Markdown): https://github.com/nexcau-create/biblioteca-energias/tree/v4/content/livros/codigos
+
+## Conexão com ferramentas de IA
+
+Um cliente compatível com MCP pode usar um servidor de leitura de repositórios públicos, como GitMCP, apontando para:
+
+- Endpoint MCP: https://gitmcp.io/nexcau-create/biblioteca-energias
+
+O suporte a MCP depende da plataforma de IA utilizada. Quando MCP não estiver disponível, o assistente pode consultar as páginas públicas do site, este arquivo `llms.txt` e os arquivos Markdown do repositório.
+
+## Limites e atualização
+
+- Este arquivo é um mapa de navegação para agentes, não substitui as fichas originais.
+- O conteúdo oficial é o que estiver publicado nas páginas e arquivos do repositório.
+- Novos registros passam a estar disponíveis após serem publicados e o site ser atualizado.
+- O acesso público permite leitura; não concede autorização para editar o repositório.
