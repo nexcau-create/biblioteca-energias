@@ -7,7 +7,7 @@ title: Biblioteca do Conhecimento Magístico
 <header class="library-hero">
   <p class="library-kicker">ACERVO DIGITAL • CONSULTA PÚBLICA</p>
   <h1>Biblioteca do Conhecimento Magístico</h1>
-  <p class="library-intro">Sete livros. Um acervo em constante construção. Conhecimento organizado para pesquisar, consultar e explorar.</p>
+  <p class="library-intro">Oito livros. Um acervo em constante construção. Conhecimento organizado para pesquisar, consultar e explorar.</p>
   <p class="library-note">Escolha um livro para entrar em seu catálogo. Novos registros serão acrescentados gradualmente.</p>
 </header>
 
@@ -42,6 +42,9 @@ title: Biblioteca do Conhecimento Magístico
   <a class="book-card book-elementos" href="livros/elementos/">
     <img class="book-cover-image" src="capas/Biblioteca%20das%20Energias_%20Elementoscuntegn.png" alt="Capa do Livro VII — Elementos" style="width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:left center;display:block;border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.18)" />
     <span class="book-caption"><strong>Livro VII — Elementos</strong><small>Meios de condução e manifestação da energia</small></span>
+  <a class="book-card book-conexao" href="livros/conexao-com-a-biblioteca/">
+    <span class="book-caption"><strong>Livro VIII — Conexão com a Biblioteca</strong><small>Como consultar o acervo usando inteligências artificiais</small></span>
+  </a>
   </a>
 </section>
 
