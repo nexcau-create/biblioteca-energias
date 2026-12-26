@@ -12,7 +12,7 @@ title: Água — Livro VII
 
 ## Princípio central de atuação
 
-Dentro do modelo magístico estudado, a Água é compreendida como um elemento de movimentação, condução e distribuição energética. Sua constituição simbólica reúne três características que explicam sua adequação ao trabalho interno: densidade, fluidez e capacidade de penetração.
+Dentro do modelo magístico estudado, a Água é compreendida como um elemento de movimentação, condução e distribuição energética. Sua constituição simbólica reúne características como densidade, fluidez e capacidade de penetração.
 
 A Água funciona como meio de transporte para a energia evocada. Ela não precisa ser a fonte daquilo que está sendo conduzido nem determinar, sozinha, o resultado do trabalho. Sua função é oferecer um modo específico de deslocamento e manifestação: um fluxo contínuo, concentrado o suficiente para acompanhar estruturas internas e fluido o suficiente para percorrê-las e alcançar diferentes regiões.
 
@@ -31,8 +31,6 @@ Essas características são entendidas como expressões de um princípio comum �
 ## Água e movimentação interna
 
 A Água é especialmente associada, nesta investigação, à movimentação energética no interior do corpo e de suas estruturas. A hipótese é que sua densidade simbólica, combinada à fluidez, oferece um meio de condução adequado a trabalhos que exigem percurso interno, alcance de regiões específicas e distribuição.
-
-Isso não significa que a Água seja o único elemento capaz de promover circulação ou alcance. Outros elementos podem ser usados para movimentar energia, mas apresentam modos de manifestação diferentes. A particularidade atribuída à Água está na combinação entre fluxo contínuo, densidade e fluidez, que a torna apropriada, dentro deste sistema, para condução e distribuição internas.
 
 A movimentação pode ser concebida de duas maneiras, ainda em investigação:
 - acompanhando canais, trajetos e estruturas já considerados existentes no modelo;
@@ -83,10 +81,10 @@ As combinações com energias, códigos, leis, runas e símbolos devem ser anali
 - A Água acompanha principalmente trajetos e canais considerados existentes ou também alcança diretamente regiões determinadas?
 - Na remoção, a Água dissolve a estrutura trabalhada ou conduz para fora algo que foi desagregado por outra ação?
 - A distribuição e a penetração são manifestações de um mesmo processo ou operações distintas?
-- Quais características diferenciam o modo de condução da Água em relação ao de outros elementos?
+- Como densidade, fluidez e penetração se articulam durante a condução?
 
 ## Observações
 
 Esta descrição registra e organiza o modelo espiritual e magístico estudado. As referências a vitaminas, minerais, sistemas corporais, órgãos e condições físicas expressam atribuições internas desse modelo; não constituem comprovação de que emanações forneçam nutrientes, alterem funções orgânicas, eliminem doenças ou substituam avaliação e tratamento de saúde.
-  
+
 [← Voltar ao Livro VII — Elementos](./)
