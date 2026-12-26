@@ -8,6 +8,8 @@ title: Energias — A
 
 ## Registros
 
+- [Aurie](./aurie) — linhagem não informada · Astral · Metal
+
 - [Adieo](./adieo) — auhu · Primordial · Fogo
 - [Aeito](./aeito) — Orion · Astral · Ar
 - [Afaeu](./afaeu) — Orion · Divina · Raio
