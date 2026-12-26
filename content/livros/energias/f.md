@@ -8,6 +8,8 @@ title: Energias — F
 
 ## Registros
 
+- [Foev](./foev) — Pesit · divina · Pressão Atmosférica
+
 - [Fotau](./fotau) — apis · Astral · Luz
 - [Fukmhae](./fukmhae) — Aht · Primordial · Ligas Metálicas
 
