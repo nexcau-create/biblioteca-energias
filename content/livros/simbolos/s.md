@@ -8,6 +8,8 @@ title: Símbolos — S
 
 ## Registros
 
+- [seuh](./seuh) — Arturiano · astral
+
 - [Sueih](./sueih) — Veriti · Astral · Estabilização espiritual e equilíbrio energético
 - [Sinep](./sinep) — Lin · Astral · Limpeza emocional e harmonização
 
